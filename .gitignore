@@ -1,0 +1,15 @@
+# Virtual environment
+cek-kulit/.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Streamlit secrets
+cek-kulit/.streamlit/secrets.toml
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/

@@ -1,0 +1,5 @@
+streamlit>=1.46
+tensorflow==2.21.0
+numpy
+scipy
+pillow

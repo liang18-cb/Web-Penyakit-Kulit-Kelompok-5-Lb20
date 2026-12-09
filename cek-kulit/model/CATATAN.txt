@@ -1,0 +1,8 @@
+Letakkan empat file dari paket_web_final.zip di folder ini:
+
+  v10_320_degradasi.keras
+  ambang.json
+  class_names.json
+  config_v10.json
+
+Aplikasi tidak membaca file CATATAN.txt ini.
